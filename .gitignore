@@ -1,0 +1,13 @@
+# Keep source code, documentation, and small reproducibility manifests on GitHub.
+data/images/
+data/*.tar.gz
+data/*.part
+data/**/*.part
+data/.download_chunks/
+data/torch_cache/
+data/baseline_features.npz
+data/baseline_features.npz.part
+data/cuisine_baseline.joblib
+__pycache__/
+.venv/
+.ipynb_checkpoints/

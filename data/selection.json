@@ -1,0 +1,54 @@
+{
+  "config": {
+    "version": 1,
+    "seed": 42,
+    "source_url": "https://data.vision.ee.ethz.ch/cvl/food-101.tar.gz",
+    "archive_md5": "85eeb15f3717b99a5da872d97d918f87",
+    "cuisines": {
+      "italian": [
+        "pizza",
+        "lasagna",
+        "risotto",
+        "tiramisu"
+      ],
+      "japanese": [
+        "sushi",
+        "sashimi",
+        "ramen",
+        "takoyaki"
+      ],
+      "french": [
+        "escargots",
+        "macarons",
+        "creme_brulee",
+        "french_onion_soup"
+      ],
+      "mexican_tex_mex": [
+        "tacos",
+        "guacamole",
+        "nachos",
+        "chicken_quesadilla"
+      ],
+      "american_style": [
+        "hamburger",
+        "hot_dog",
+        "baby_back_ribs",
+        "pulled_pork_sandwich"
+      ]
+    },
+    "per_dish": {
+      "train": 300,
+      "validation": 75,
+      "test": 125
+    }
+  },
+  "manifest_sha256": "987345a899fc080569a6c5b3a9cf4dc420590161ef1ad644fb6393d2ae219be7",
+  "images": 10000,
+  "label_mapping": {
+    "italian": 0,
+    "japanese": 1,
+    "french": 2,
+    "mexican_tex_mex": 3,
+    "american_style": 4
+  }
+}
