@@ -1,0 +1,1803 @@
+[
+  {
+    "id": 334,
+    "annotations": [
+      {
+        "id": 463,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "aLbYcMBElZ",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T13:50:07.888082Z",
+        "updated_at": "2026-12-19T13:50:07.888149Z",
+        "draft_created_at": null,
+        "lead_time": 14.332,
+        "prediction": {},
+        "result_count": 1,
+        "unique_id": "3198e1ca-ce2d-46b0-b155-0c99656560dc",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 334,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_9aa605863002f55f",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_9aa605863002f55f.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.196895Z",
+    "updated_at": "2026-12-19T13:50:07.944718Z",
+    "allow_skip": true,
+    "inner_id": 1,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 335,
+    "annotations": [
+      {
+        "id": 464,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "italian"
+              ]
+            },
+            "id": "kQKHzCofr8",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "It looks similar to pizza, so I will assume it's Italian"
+              ]
+            },
+            "id": "LkcOks3e7d",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T13:51:32.145427Z",
+        "updated_at": "2026-12-19T13:51:32.145460Z",
+        "draft_created_at": "2026-12-19T13:51:26.698326Z",
+        "lead_time": 72.793,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "6bdd07f2-2645-4c12-a8dd-ae359041cc2e",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 335,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_492b845f888c70b4",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_492b845f888c70b4.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.196975Z",
+    "updated_at": "2026-12-19T13:51:32.190005Z",
+    "allow_skip": true,
+    "inner_id": 2,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 336,
+    "annotations": [
+      {
+        "id": 465,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "american_style"
+              ]
+            },
+            "id": "vfA3yu289Z",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "That's a hot dog. It's clearly American. "
+              ]
+            },
+            "id": "F_llAgjetB",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T13:52:13.310241Z",
+        "updated_at": "2026-12-19T13:52:13.310277Z",
+        "draft_created_at": "2026-12-19T13:51:45.180163Z",
+        "lead_time": 38.702,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "eb38335b-8003-450d-bf19-689f1f80dd98",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 336,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_e827c5ad53ba366b",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_e827c5ad53ba366b.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.197032Z",
+    "updated_at": "2026-12-19T13:52:13.369394Z",
+    "allow_skip": true,
+    "inner_id": 3,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 337,
+    "annotations": [
+      {
+        "id": 466,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "italian"
+              ]
+            },
+            "id": "mJoe6KYfFl",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "I can't say for sure, but this looks like pizza."
+              ]
+            },
+            "id": "9mCi9k7KqS",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T13:52:46.778946Z",
+        "updated_at": "2026-12-19T13:52:46.778976Z",
+        "draft_created_at": "2026-12-19T13:52:26.530303Z",
+        "lead_time": 31.276,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "d5644dc7-a534-48fc-b9d6-a86ef7969c2d",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 337,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_0d4ff1f856946a52",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_0d4ff1f856946a52.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.197088Z",
+    "updated_at": "2026-12-19T13:52:46.831015Z",
+    "allow_skip": true,
+    "inner_id": 4,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 338,
+    "annotations": [
+      {
+        "id": 467,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "NElQ-DwfnQ",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "I'm on the fence between Italian and French, so I can't tell which one it is."
+              ]
+            },
+            "id": "X-EXpRzdi0",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T13:53:38.175481Z",
+        "updated_at": "2026-12-19T13:53:38.175511Z",
+        "draft_created_at": "2026-12-19T13:53:03.279197Z",
+        "lead_time": 49.921,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "5554aa42-ff56-42f1-b88d-0973e8a2feb0",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 338,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_ca466bbca1b064a9",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_ca466bbca1b064a9.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.197173Z",
+    "updated_at": "2026-12-19T13:53:38.225648Z",
+    "allow_skip": true,
+    "inner_id": 5,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 339,
+    "annotations": [
+      {
+        "id": 468,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "sHZwxEgnJk",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "Since I can't use text alone to identify a cuisine. I can't say that it's Japanese merely based on the text."
+              ]
+            },
+            "id": "1Yr3-rwA2V",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T13:57:10.791145Z",
+        "updated_at": "2026-12-19T13:57:10.791178Z",
+        "draft_created_at": "2026-12-19T13:56:41.791305Z",
+        "lead_time": 211.078,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "5d897a25-afd6-4470-b320-6f93dca8322f",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 339,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_4f26ca93b574421e",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_4f26ca93b574421e.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.197228Z",
+    "updated_at": "2026-12-19T13:57:10.841341Z",
+    "allow_skip": true,
+    "inner_id": 6,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 340,
+    "annotations": [
+      {
+        "id": 469,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "japanese"
+              ]
+            },
+            "id": "xsWpZcG6I6",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "That looks like Sushi. "
+              ]
+            },
+            "id": "jXqp4zP-gD",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T13:58:24.048057Z",
+        "updated_at": "2026-12-19T13:58:24.048073Z",
+        "draft_created_at": "2026-12-19T13:57:21.882982Z",
+        "lead_time": 70.554,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "38ce0d98-14df-4792-8171-288d00939b7a",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 340,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_e1d26497cf8a5cda",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_e1d26497cf8a5cda.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.197283Z",
+    "updated_at": "2026-12-19T13:58:24.077327Z",
+    "allow_skip": true,
+    "inner_id": 7,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 341,
+    "annotations": [
+      {
+        "id": 470,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "mexican_tex_mex"
+              ]
+            },
+            "id": "xX-fDjJKmQ",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "That looks like Nachos "
+              ]
+            },
+            "id": "DlewrBHVnq",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T13:58:43.140225Z",
+        "updated_at": "2026-12-19T13:58:43.140255Z",
+        "draft_created_at": "2026-12-19T13:58:35.630588Z",
+        "lead_time": 17.328,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "b18d2c33-7bc4-41e7-b2b3-b38ed6d57e0d",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 341,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_354e7103d61ba60a",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_354e7103d61ba60a.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.197336Z",
+    "updated_at": "2026-12-19T13:58:43.188576Z",
+    "allow_skip": true,
+    "inner_id": 8,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 342,
+    "annotations": [
+      {
+        "id": 471,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "Na4B2xkAcW",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "I honestly have no idea what that is."
+              ]
+            },
+            "id": "JbJ8PGh7ne",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T13:59:21.306722Z",
+        "updated_at": "2026-12-19T13:59:21.306738Z",
+        "draft_created_at": "2026-12-19T13:58:58.286224Z",
+        "lead_time": 36.076,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "bf146fb4-8c10-4010-af83-c63e608f9e13",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 342,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_28f47fca18e876fb",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_28f47fca18e876fb.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.197401Z",
+    "updated_at": "2026-12-19T13:59:21.335966Z",
+    "allow_skip": true,
+    "inner_id": 9,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 343,
+    "annotations": [
+      {
+        "id": 472,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "french"
+              ]
+            },
+            "id": "0xMsExwRpD",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "I think this is Macaron."
+              ]
+            },
+            "id": "6ZWZxGpHj8",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T14:00:01.225034Z",
+        "updated_at": "2026-12-19T14:00:01.225068Z",
+        "draft_created_at": "2026-12-19T13:59:31.508046Z",
+        "lead_time": 38.316,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "51c10dfc-d8e7-4f06-9d51-2d7c0c0bfea9",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 343,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_74b22df86bb52ee0",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_74b22df86bb52ee0.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.197457Z",
+    "updated_at": "2026-12-19T14:00:01.258350Z",
+    "allow_skip": true,
+    "inner_id": 10,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 344,
+    "annotations": [
+      {
+        "id": 473,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "pVXjHJhh5j",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "It's either Japanese or French."
+              ]
+            },
+            "id": "Wvv9SePA_i",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T14:00:25.178022Z",
+        "updated_at": "2026-12-19T14:00:25.178053Z",
+        "draft_created_at": "2026-12-19T14:00:12.972977Z",
+        "lead_time": 22.062,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "26c773d8-77ea-4fca-a120-ca469335b631",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 344,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_a77b3de19e232be8",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_a77b3de19e232be8.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.197510Z",
+    "updated_at": "2026-12-19T14:00:25.232554Z",
+    "allow_skip": true,
+    "inner_id": 11,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 345,
+    "annotations": [
+      {
+        "id": 474,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "qm5ZcVovTJ",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T14:00:33.783202Z",
+        "updated_at": "2026-12-19T14:00:33.783242Z",
+        "draft_created_at": null,
+        "lead_time": 7.315,
+        "prediction": {},
+        "result_count": 1,
+        "unique_id": "b8894e04-7297-48e5-a3a8-50c4fa5b9147",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 345,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_6d7cb6abd0fd84d1",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_6d7cb6abd0fd84d1.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.197563Z",
+    "updated_at": "2026-12-19T14:00:33.837978Z",
+    "allow_skip": true,
+    "inner_id": 12,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 346,
+    "annotations": [
+      {
+        "id": 475,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "japanese"
+              ]
+            },
+            "id": "j1m8Emzr8J",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "I'm almost sure that this is teriyaki chicken."
+              ]
+            },
+            "id": "-DeFMh3Pqf",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T14:01:07.598608Z",
+        "updated_at": "2026-12-19T14:01:07.598628Z",
+        "draft_created_at": "2026-12-19T14:00:45.600060Z",
+        "lead_time": 32.524,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "cb460d7b-afa9-4826-83c4-21fbc8b23308",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 346,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_1a7ffdec9851651e",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_1a7ffdec9851651e.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.197616Z",
+    "updated_at": "2026-12-19T14:01:07.631288Z",
+    "allow_skip": true,
+    "inner_id": 13,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 347,
+    "annotations": [
+      {
+        "id": 476,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "japanese"
+              ]
+            },
+            "id": "JXZg88OGzU",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "Sushi"
+              ]
+            },
+            "id": "ch0GCoR7qs",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T14:01:17.358521Z",
+        "updated_at": "2026-12-19T14:01:17.358591Z",
+        "draft_created_at": "2026-12-19T14:01:16.848876Z",
+        "lead_time": 8.28,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "53d9cb9c-5975-480b-98fe-e564739dfa7b",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 347,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_a3c60162f5c8c4d1",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_a3c60162f5c8c4d1.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.197670Z",
+    "updated_at": "2026-12-19T14:01:17.407273Z",
+    "allow_skip": true,
+    "inner_id": 14,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 348,
+    "annotations": [
+      {
+        "id": 477,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "american_style"
+              ]
+            },
+            "id": "_435lXux_C",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "Looks like American fast food."
+              ]
+            },
+            "id": "k7Gbt5L0Bu",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T14:01:47.283675Z",
+        "updated_at": "2026-12-19T14:01:47.283712Z",
+        "draft_created_at": "2026-12-19T14:01:32.127509Z",
+        "lead_time": 25.341,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "da232da6-d0e3-4736-a291-ef3e3a172d19",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 348,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_adc98b295228076e",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_adc98b295228076e.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.197722Z",
+    "updated_at": "2026-12-19T14:01:47.354678Z",
+    "allow_skip": true,
+    "inner_id": 15,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 349,
+    "annotations": [
+      {
+        "id": 478,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "american_style"
+              ]
+            },
+            "id": "Xirvh5SE_n",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "That is pizza, but it's American-style pizza."
+              ]
+            },
+            "id": "5SW2B_Eg5p",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T14:02:23.095945Z",
+        "updated_at": "2026-12-19T14:02:23.095993Z",
+        "draft_created_at": "2026-12-19T14:01:55.555623Z",
+        "lead_time": 34.566,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "394259e2-7364-42d9-8038-33014c07a0e1",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 349,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_faa0319e3f8d6e11",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_faa0319e3f8d6e11.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.197775Z",
+    "updated_at": "2026-12-19T14:02:23.150807Z",
+    "allow_skip": true,
+    "inner_id": 16,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 350,
+    "annotations": [
+      {
+        "id": 479,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "oHDDAu2GEq",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "That's bread; it can be from anywhere."
+              ]
+            },
+            "id": "oskByWgWZA",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T14:02:44.645353Z",
+        "updated_at": "2026-12-19T14:02:44.645384Z",
+        "draft_created_at": "2026-12-19T14:02:34.174459Z",
+        "lead_time": 20.004,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "8ad8d75d-2f98-4da4-b1c4-e07780940c42",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 350,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_48fcb36a28001411",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_48fcb36a28001411.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.197838Z",
+    "updated_at": "2026-12-19T14:02:44.692598Z",
+    "allow_skip": true,
+    "inner_id": 17,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 351,
+    "annotations": [
+      {
+        "id": 480,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "uh3J-Zmzhd",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "That's not food!"
+              ]
+            },
+            "id": "fQrKj-Jrof",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T14:03:05.172447Z",
+        "updated_at": "2026-12-19T14:03:05.172485Z",
+        "draft_created_at": "2026-12-19T14:03:01.496681Z",
+        "lead_time": 16.278,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "045c161d-800b-4850-9975-2ba73403baf7",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 351,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_2251be6cb278eee6",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_2251be6cb278eee6.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.197892Z",
+    "updated_at": "2026-12-19T14:03:05.225999Z",
+    "allow_skip": true,
+    "inner_id": 18,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 352,
+    "annotations": [
+      {
+        "id": 481,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "ZCD4J0Laiu",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "That looks French, but I'm not sure."
+              ]
+            },
+            "id": "Yf6Otr-MRi",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T14:03:27.720342Z",
+        "updated_at": "2026-12-19T14:03:27.720376Z",
+        "draft_created_at": "2026-12-19T14:03:16.284086Z",
+        "lead_time": 20.029,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "81280e3a-3481-4dc4-a28e-1924009fb102",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 352,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_4b5f07f2da5ef44a",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_4b5f07f2da5ef44a.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.197944Z",
+    "updated_at": "2026-12-19T14:03:27.758978Z",
+    "allow_skip": true,
+    "inner_id": 19,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 353,
+    "annotations": [
+      {
+        "id": 482,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "JfN39e9XOU",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "I have no idea what that is; it looks somewhat Italian."
+              ]
+            },
+            "id": "DBt1ZYUJWK",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T14:04:12.122197Z",
+        "updated_at": "2026-12-19T14:04:12.122215Z",
+        "draft_created_at": "2026-12-19T14:03:43.227920Z",
+        "lead_time": 38.066,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "f0b3587d-4997-4301-a03a-abfa419775c5",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 353,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_a0c29f0b3346b3ef",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_a0c29f0b3346b3ef.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.197997Z",
+    "updated_at": "2026-12-19T14:04:12.152859Z",
+    "allow_skip": true,
+    "inner_id": 20,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 354,
+    "annotations": [
+      {
+        "id": 483,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "mexican_tex_mex"
+              ]
+            },
+            "id": "iWqZ-c4fOh",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "Looks like Quesadilla. "
+              ]
+            },
+            "id": "48dw2E2c3s",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T14:04:50.231991Z",
+        "updated_at": "2026-12-19T14:04:50.232020Z",
+        "draft_created_at": "2026-12-19T14:04:23.617196Z",
+        "lead_time": 36.721,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "55f0e5df-c6aa-4e18-b3ef-59b07e103851",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 354,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_abda801260a28d79",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_abda801260a28d79.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.198052Z",
+    "updated_at": "2026-12-19T14:04:50.266417Z",
+    "allow_skip": true,
+    "inner_id": 21,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 355,
+    "annotations": [
+      {
+        "id": 484,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "mexican_tex_mex"
+              ]
+            },
+            "id": "tCagkiZ-Pq",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "Looks like a Tex-Mex, but I'm not very sure."
+              ]
+            },
+            "id": "rU7v3QbNZ4",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T14:05:27.604611Z",
+        "updated_at": "2026-12-19T14:05:27.604655Z",
+        "draft_created_at": "2026-12-19T14:05:04.879591Z",
+        "lead_time": 36.112,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "dfb71cbf-4abe-489d-ae32-84b3b9ce2850",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 355,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_bf80761598098986",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_bf80761598098986.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.198130Z",
+    "updated_at": "2026-12-19T14:05:27.658774Z",
+    "allow_skip": true,
+    "inner_id": 22,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 356,
+    "annotations": [
+      {
+        "id": 485,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "mexican_tex_mex"
+              ]
+            },
+            "id": "L9ieZoPCrr",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "That is Quesadilla"
+              ]
+            },
+            "id": "xJjnkqU7i-",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T14:05:46.515035Z",
+        "updated_at": "2026-12-19T14:05:46.515069Z",
+        "draft_created_at": "2026-12-19T14:05:39.849087Z",
+        "lead_time": 17.751,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "ae815f59-d2d0-4297-bf78-ec8601f109e1",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 356,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_9c7779c347db5e35",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_9c7779c347db5e35.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.198184Z",
+    "updated_at": "2026-12-19T14:05:46.574083Z",
+    "allow_skip": true,
+    "inner_id": 23,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 357,
+    "annotations": [
+      {
+        "id": 486,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "american_style"
+              ]
+            },
+            "id": "HcYHB7Vd2X",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "That's American-style pizza."
+              ]
+            },
+            "id": "mH1khpk6Y9",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T14:06:05.380257Z",
+        "updated_at": "2026-12-19T14:06:05.380293Z",
+        "draft_created_at": "2026-12-19T14:05:58.508944Z",
+        "lead_time": 17.254,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "88afa66b-67c7-4e57-b0d0-6cedc18f2a64",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 357,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_3554f286abe0c1d4",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_3554f286abe0c1d4.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.198248Z",
+    "updated_at": "2026-12-19T14:06:05.421528Z",
+    "allow_skip": true,
+    "inner_id": 24,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  },
+  {
+    "id": 358,
+    "annotations": [
+      {
+        "id": 487,
+        "result": [
+          {
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            },
+            "id": "pEaoTaAV0G",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "origin": "manual"
+          },
+          {
+            "value": {
+              "text": [
+                "I really can't tell. It's covered in what appears to be BBQ sauce, but I can't say it's American-style just based on that."
+              ]
+            },
+            "id": "Zp1qesbes3",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-19T14:07:02.934032Z",
+        "updated_at": "2026-12-19T14:07:02.934063Z",
+        "draft_created_at": "2026-12-19T14:06:15.871196Z",
+        "lead_time": 56.282,
+        "prediction": {},
+        "result_count": 2,
+        "unique_id": "230ad10b-967c-4034-a56a-413dcf4bbd85",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 358,
+        "project": 47,
+        "parent_prediction": null,
+        "parent_annotation": null
+      }
+    ],
+    "file_upload": "ddd70382-human_tasks.json",
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "example_id": "fg_a271a8d4bb68e2d0",
+      "image": "https://raw.githubusercontent.com/Mohammad-Kanaan/FoodGuessr/d171e6097ccac7182bd3db1abc0d98f185a58fca/annotation/images/fg_a271a8d4bb68e2d0.jpg"
+    },
+    "meta": {
+      "annotation_source": "human_self_reported",
+      "annotator_pseudonym": "human_A",
+      "account_metadata_removed": true
+    },
+    "created_at": "2026-12-19T13:49:28.198302Z",
+    "updated_at": "2026-12-19T14:07:02.979667Z",
+    "allow_skip": true,
+    "inner_id": 25,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 47
+  }
+]

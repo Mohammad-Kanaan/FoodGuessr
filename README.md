@@ -132,11 +132,16 @@ This repository is self-contained. The notebooks read `data/manifest.csv`, with
 
 ## Annotation and quality evaluation
 
-The completed annotation work is an **AI-generated fictional-profile simulation**:
+Files are separated into `annotation/pilot/`, `annotation/main/` (AI simulation),
+and [annotation/human/](annotation/human/README.md) (one completed human round).
+The human folder contains the same 25 image tasks, a sanitized human export and
+the human-quality summary. Its analysis stays separate from the AI simulation.
+
+The AI annotation work is an **AI-generated fictional-profile simulation**:
 the same assistant produced two role responses for each of five pilot images and
 five role responses for each of 25 main images. These are not independent human
-judgments. Human annotation collection has not been performed; this repository
-does not claim that the simulation fulfills a human-annotation requirement.
+judgments. A separate single-human round has since been collected and evaluated
+below. The AI role outputs are never counted as additional human annotators.
 
 | Material | Pilot | Main |
 |---|---|---|
@@ -231,6 +236,26 @@ reference matching to 64% and 28%. Dataset references are not independently
 adjudicated gold labels. These results do not establish human agreement, causal
 quality improvements or general cuisine-recognition accuracy. Human feedback,
 human adjudication and control review remain pending.
+
+### Single-human annotation results
+
+One person labeled the same 25 evaluation images once in
+[human project 47](https://labelstudio.marcosbaez.com/projects/47/data).
+The [human export](annotation/human/human_tasks_export.json),
+[executed human quality notebook](food_human_annotation_quality.ipynb), and
+[summary](annotation/human/human_quality_summary.json) remain separate from AI outputs.
+Run the notebook after preparing the reference mapping; it requires no server or AI labels.
+
+All 25 responses are complete. Nine match the mapped references (36% all-item
+matching), 11 are abstentions, and five selected cuisines differ from the references.
+Cuisine-response coverage is 56%; matching among those 14 responses is 64.3%.
+Both no-food images received Cannot determine. The notebook includes per-cuisine
+counts, a confusion plot with abstentions visible, image/hash checks and item review.
+It does not calculate inter-annotator agreement, repeat consistency or crowd voting
+for this one-person round. References are not adjudicated gold labels; prior AI
+results were available, so blinding and a causal assistance comparison are not claimed.
+Raw account details are kept only in the ignored private original. Human labels
+have not been replaced by references or AI votes.
 
 ## Current validation results
 

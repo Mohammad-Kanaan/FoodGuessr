@@ -159,6 +159,22 @@ def main():
         print('GitHub-ready: 25 evaluation images in annotation/main/images/ and main/main_tasks_github.json.')
         print('GitHub ref:', args.github_ref, '| repository:', args.github_repo)
         print('These URLs become available only after the images are pushed to the public repository.')
+    # The human round uses exactly the same unlabeled public tasks as the main simulation.
+    github_source = OUTPUT / 'main' / 'main_tasks_github.json'
+    if github_source.exists():
+        human_tasks = json.loads(github_source.read_text(encoding='utf-8'))
+        expected_ids = {row['example_id'] for row in reference if row['role'] == 'evaluation'}
+        if (len(human_tasks) != 25 or
+                {task['data']['example_id'] for task in human_tasks} != expected_ids or
+                any(set(task) != {'data'} or set(task['data']) != {'example_id', 'image'}
+                    for task in human_tasks)):
+            raise ValueError('Human tasks must be the same 25 unlabeled evaluation images.')
+        human_output = OUTPUT / 'human' / 'human_tasks.json'
+        human_output.parent.mkdir(parents=True, exist_ok=True)
+        temporary = human_output.with_suffix('.json.part')
+        temporary.write_bytes(github_source.read_bytes())
+        temporary.replace(human_output)
+        print('Human round: 25 unlabeled URL tasks in human/human_tasks.json.')
     print('Ready: 5 pilot tasks and 30 main tasks (25 evaluation + 5 control candidates).')
     print('Control candidates require human review before use as known-answer checks.')
     print('Import task JSON only. Keep reference.csv unavailable to annotators.')

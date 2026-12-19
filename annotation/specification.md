@@ -2,7 +2,7 @@
 
 **Version:** 3 — AI pilot reviewed; prospective guideline clarifications.
 
-**Status:** AI-profile pilot and 25-image main simulation imported, exported and analyzed. Human annotation, human pilot feedback and control review remain pending. The single-annotator procedure below is an unperformed alternative.
+**Status:** AI-profile pilot and 25-image main simulation imported, exported and analyzed. A separate single-human main round is also completed; human pilot feedback and control review remain pending. The single-annotator procedure below is an unperformed alternative.
 
 **Recorded technical pilot:** The separate AI-profile simulation has been imported
 and exported through Label Studio. Its [quality notebook](../food_annotation_quality.ipynb)
@@ -282,6 +282,42 @@ export or source labels. Human adjudication has not occurred.
 
 The unperformed human study described above remains a separate alternative;
 simulated role outputs do not establish human annotation collection.
+
+## Single-human main round (completed)
+
+The separate [human folder](human/README.md) contains `human/human_tasks.json`,
+with the same 25 evaluation images, ordering and URLs as the AI main sample, and
+no prefilled labels. One person annotated each image once in
+[project 47](https://labelstudio.marcosbaez.com/projects/47/data). This is separate
+from the unperformed two-round alternative above. The exported responses are
+saved as `human/human_tasks_export.json`; unnecessary account details were removed
+and the raw original retained locally. Every label and comment is preserved.
+The original export contained one account, represented in analysis as `human_A`.
+
+The executed [human notebook](../food_human_annotation_quality.ipynb) verifies
+25 completed judgments, unique task/image mappings, no predictions, valid labels
+and 25 readable image hashes. It uses no AI labels. Nine responses match the
+mapped references (36% of all items); 11 are abstentions and five are differing
+cuisine responses. Coverage is 56%; reference matching on the 14 selected cuisines
+is 64.3%. Both no-food cases received guideline-consistent abstentions, even though
+all-item reference matching counts them as non-matches.
+
+The per-cuisine table and confusion plot keep abstentions visible. Five differing
+cuisine choices and eleven abstentions give 16 review candidates. The references
+for two images are pizza/Italian but the human selected American-style; two other
+images have ribs/American-style references but were labeled Japanese or Mexican /
+Tex-Mex. A heavily topped food with a quesadilla/Mexican / Tex-Mex reference was
+labeled American-style. These are review observations, not proof that the human
+was careless or that every reference is visibly unambiguous. No adjudication or
+automatic correction has occurred.
+
+One person and one round do not support inter-annotator agreement, repeatability
+or majority voting. The original human judgment is retained; no AI vote is mixed
+into a human consensus. Earlier AI outputs were available before the round;
+actual consultation and prior reference exposure are not independently recorded,
+so the round is not claimed to be blinded or a controlled assistance experiment.
+The notebook saves `human/human_quality_summary.json`. Human pilot feedback and
+control review remain unperformed.
 
 ## Preparing the sample
 
