@@ -1,0 +1,32 @@
+[
+  {
+    "data": {
+      "example_id": "fg_7152f8adfa910ebf",
+      "image": "/data/local-files/?d=annotation_images/fg_7152f8adfa910ebf.jpg"
+    }
+  },
+  {
+    "data": {
+      "example_id": "fg_6117cc7b378f5f55",
+      "image": "/data/local-files/?d=annotation_images/fg_6117cc7b378f5f55.jpg"
+    }
+  },
+  {
+    "data": {
+      "example_id": "fg_dcc5141a66369fb9",
+      "image": "/data/local-files/?d=annotation_images/fg_dcc5141a66369fb9.jpg"
+    }
+  },
+  {
+    "data": {
+      "example_id": "fg_b71970e2513445ed",
+      "image": "/data/local-files/?d=annotation_images/fg_b71970e2513445ed.jpg"
+    }
+  },
+  {
+    "data": {
+      "example_id": "fg_545023f77f7ff5eb",
+      "image": "/data/local-files/?d=annotation_images/fg_545023f77f7ff5eb.jpg"
+    }
+  }
+]

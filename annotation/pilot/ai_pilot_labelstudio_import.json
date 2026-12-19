@@ -1,0 +1,342 @@
+[
+  {
+    "data": {
+      "example_id": "fg_7152f8adfa910ebf",
+      "image": "/data/upload/44/e240f63f-fg_7152f8adfa910ebf.jpg",
+      "annotation_origin": "AI-generated fictional-profile simulation; not human annotations",
+      "human_annotators_represented": 0,
+      "independent_reviewers": false,
+      "prior_response_exposure": true,
+      "simulation_source_sha256": "2eec1991bed84d4e24e7cf2f6ffb1fdf02d2aea59df553487b6e5b3acf363b35",
+      "image_url_provenance": "Uploaded filenames from the project-creation screenshot; server-relative Label Studio upload URLs. Live access not verified."
+    },
+    "predictions": [
+      {
+        "model_version": "AI_RP_Alex",
+        "result": [
+          {
+            "id": "cuisine",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "american_style"
+              ]
+            }
+          },
+          {
+            "id": "explanation",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "The main food looks like glazed ribs, a familiar barbecue meal within this fictional home-cooking repertoire. Alex assigns American-style, although this association is not enough to establish the actual origin."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "model_version": "AI_RP_Robin",
+        "result": [
+          {
+            "id": "cuisine",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            }
+          },
+          {
+            "id": "explanation",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "Glazed grilled meat can appear in several cuisines. Robin does not consider the vegetables and dark sauce sufficient to distinguish among the project groups."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "example_id": "fg_6117cc7b378f5f55",
+      "image": "/data/upload/44/91599567-fg_6117cc7b378f5f55.jpg",
+      "annotation_origin": "AI-generated fictional-profile simulation; not human annotations",
+      "human_annotators_represented": 0,
+      "independent_reviewers": false,
+      "prior_response_exposure": true,
+      "simulation_source_sha256": "2eec1991bed84d4e24e7cf2f6ffb1fdf02d2aea59df553487b6e5b3acf363b35",
+      "image_url_provenance": "Uploaded filenames from the project-creation screenshot; server-relative Label Studio upload URLs. Live access not verified."
+    },
+    "predictions": [
+      {
+        "model_version": "AI_RP_Alex",
+        "result": [
+          {
+            "id": "cuisine",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "italian"
+              ]
+            }
+          },
+          {
+            "id": "explanation",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "The pizza base, melted cheese and tomato are clearly recognizable. Pizza is a familiar Italian example in the guidelines."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "model_version": "AI_RP_Robin",
+        "result": [
+          {
+            "id": "cuisine",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "italian"
+              ]
+            }
+          },
+          {
+            "id": "explanation",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "The main food is clearly pizza with tomato, cheese and basil, matching the Italian project definition."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "example_id": "fg_dcc5141a66369fb9",
+      "image": "/data/upload/44/fa24ccb3-fg_dcc5141a66369fb9.jpg",
+      "annotation_origin": "AI-generated fictional-profile simulation; not human annotations",
+      "human_annotators_represented": 0,
+      "independent_reviewers": false,
+      "prior_response_exposure": true,
+      "simulation_source_sha256": "2eec1991bed84d4e24e7cf2f6ffb1fdf02d2aea59df553487b6e5b3acf363b35",
+      "image_url_provenance": "Uploaded filenames from the project-creation screenshot; server-relative Label Studio upload URLs. Live access not verified."
+    },
+    "predictions": [
+      {
+        "model_version": "AI_RP_Alex",
+        "result": [
+          {
+            "id": "cuisine",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            }
+          },
+          {
+            "id": "explanation",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "The browned cheese topping is recognizable, but the filling beneath it is unclear. Alex cannot confidently identify the main dish."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "model_version": "AI_RP_Robin",
+        "result": [
+          {
+            "id": "cuisine",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            }
+          },
+          {
+            "id": "explanation",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "Robin recognizes a gratinated surface but cannot confidently identify the underlying dish from the partially visible filling. Cheese and a baked serving bowl alone do not justify selecting French."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "example_id": "fg_b71970e2513445ed",
+      "image": "/data/upload/44/c326dcac-fg_b71970e2513445ed.jpg",
+      "annotation_origin": "AI-generated fictional-profile simulation; not human annotations",
+      "human_annotators_represented": 0,
+      "independent_reviewers": false,
+      "prior_response_exposure": true,
+      "simulation_source_sha256": "2eec1991bed84d4e24e7cf2f6ffb1fdf02d2aea59df553487b6e5b3acf363b35",
+      "image_url_provenance": "Uploaded filenames from the project-creation screenshot; server-relative Label Studio upload URLs. Live access not verified."
+    },
+    "predictions": [
+      {
+        "model_version": "AI_RP_Alex",
+        "result": [
+          {
+            "id": "cuisine",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            }
+          },
+          {
+            "id": "explanation",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "The image shows topped chips and several dips. Under this stipulated limited familiarity, Alex cannot confidently connect the complete dish to a cuisine group."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "model_version": "AI_RP_Robin",
+        "result": [
+          {
+            "id": "cuisine",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "mexican_tex_mex"
+              ]
+            }
+          },
+          {
+            "id": "explanation",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "Tortilla chips, cheese, jalapenos and accompanying guacamole and sour cream support identifying nachos, which fit the Mexican / Tex-Mex examples."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "example_id": "fg_545023f77f7ff5eb",
+      "image": "/data/upload/44/6f444020-fg_545023f77f7ff5eb.jpg",
+      "annotation_origin": "AI-generated fictional-profile simulation; not human annotations",
+      "human_annotators_represented": 0,
+      "independent_reviewers": false,
+      "prior_response_exposure": true,
+      "simulation_source_sha256": "2eec1991bed84d4e24e7cf2f6ffb1fdf02d2aea59df553487b6e5b3acf363b35",
+      "image_url_provenance": "Uploaded filenames from the project-creation screenshot; server-relative Label Studio upload URLs. Live access not verified."
+    },
+    "predictions": [
+      {
+        "model_version": "AI_RP_Alex",
+        "result": [
+          {
+            "id": "cuisine",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "cannot_determine"
+              ]
+            }
+          },
+          {
+            "id": "explanation",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "A broth bowl with egg and garnishes is visible, but Alex lacks sufficient familiarity with this preparation to choose its cuisine group."
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "model_version": "AI_RP_Robin",
+        "result": [
+          {
+            "id": "cuisine",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "japanese"
+              ]
+            }
+          },
+          {
+            "id": "explanation",
+            "from_name": "comment",
+            "to_name": "image",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "The broth bowl, halved eggs, seaweed and other toppings support recognizing ramen within the Japanese group. The decision follows the main food rather than restaurant context."
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

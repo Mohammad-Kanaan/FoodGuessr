@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "simulation_run": "profiled_pilot",
+  "annotation_origin": "AI-generated fictional-profile simulation",
+  "human_annotators_represented": 0,
+  "independent_reviewers": false,
+  "prior_response_exposure": true,
+  "generation_note": "The same assistant visually reviewed all five images again in this conversation and generated responses under two fictional profiles. Earlier illustrative labels and profile descriptions remain available in the conversation, so this is not an independent or blinded repeatability experiment.",
+  "interpretation": "These are role-play judgments under stipulated familiarity and decision-style assumptions. They are not human annotations, independently sampled participants, or evidence that these personality traits cause a particular label. This file is not a Label Studio export.",
+  "reference_labels_consulted": false,
+  "reviewer_profiles": [
+    {
+      "profile_id": "fictional_home_cook",
+      "simulated_pass": "ai_pass_1",
+      "fictional": true,
+      "display_name": "Alex - fictional practical home cook",
+      "profile_summary": "Alex enjoys making familiar meals well rather than trying a new cuisine every week. Their food knowledge comes mainly from home cooking, family meals, takeaways and casual restaurants. They are comfortable recognizing familiar dishes but do not consider themselves a food expert.",
+      "everyday_context": "Usually plans straightforward weeknight dinners and repeats recipes that work. Often prepares pizza, pasta, burgers and grilled meats. When eating somewhere unfamiliar, tends to order a recognizable option rather than learn a new menu.",
+      "food_familiarity": {
+        "italian": "High familiarity with pizza and common pasta dishes; less familiarity with regional dishes and desserts.",
+        "american_style": "High familiarity with burgers, barbecue-style ribs, grilled meat and casual restaurant meals.",
+        "japanese": "Limited familiarity; a few foods may look recognizable, but noodles, toppings and preparation styles are not confidently distinguished.",
+        "mexican_tex_mex": "Limited familiarity with dish names and combinations of chips, tortillas, dips and toppings.",
+        "french": "Limited familiarity beyond a few widely known foods; a cheese-topped or baked dish is not automatically recognized."
+      },
+      "personality_and_work_style": [
+        "Practical and routine-oriented: looks for the simplest recognizable interpretation of the main food.",
+        "Decisive within familiar territory, but uncomfortable giving an unfamiliar food a confident name.",
+        "Conscientious about completing the task and willing to use Cannot determine instead of inventing expertise.",
+        "Prefers short, concrete explanations over detailed culinary terminology."
+      ],
+      "visual_attention": [
+        "Starts with the dominant food shape: pizza base, bun, slab of grilled meat or a bowl.",
+        "Notices familiar cooking cues such as grilling, melted cheese and sauces.",
+        "May miss distinctions carried by less familiar garnishes, fillings or preparation methods.",
+        "Uses side dishes only as supporting context and is instructed not to classify from packaging language or decor."
+      ],
+      "decision_policy": "Read the common guidelines, identify the main food, and compare it with familiar examples. Use Cannot determine when the food cannot be identified within this stipulated knowledge profile. Familiarity with a broad visual pattern is a possible source of overgeneralization, not permission to ignore the abstention rule.",
+      "uncertainty_behavior": "Uncertainty is uneven: low for obvious pizza, higher for unfamiliar bowls, topped snacks or obscured fillings. A familiar-looking barbecue presentation may invite a label even when the evidence is not cuisine-specific.",
+      "hypothesized_labeling_effects": [
+        "Could identify pizza and familiar American-style meals more readily than dishes outside those routines.",
+        "Could over-associate glazed rib-like meat with American-style barbecue even though similar meat dishes exist elsewhere.",
+        "Could abstain on a recognizable dish that someone with broader food exposure would name.",
+        "Could confuse familiarity with sufficient visual evidence; that possibility needs evaluation rather than being assumed as a fact."
+      ],
+      "expected_strengths": [
+        "Recognizing familiar main foods despite ordinary changes in plating.",
+        "Using clear, understandable comments and acknowledging unfamiliarity."
+      ],
+      "limitations": [
+        "A narrow food repertoire is not a measure of general intelligence or annotation care.",
+        "This profile is a fictional scenario, not a representative sample of home cooks."
+      ],
+      "illustrative_comment_style": "I can see the grilled meat, but I cannot identify a cuisine from the food alone."
+    },
+    {
+      "profile_id": "fictional_food_enthusiast",
+      "simulated_pass": "ai_pass_2",
+      "fictional": true,
+      "display_name": "Robin - fictional curious food enthusiast",
+      "profile_summary": "Robin actively explores restaurant menus and enjoys understanding how dishes are assembled. Their knowledge is broader than Alex's in Japanese, Mexican/Tex-Mex and some French foods, but they are an interested non-expert rather than a trained chef.",
+      "everyday_context": "Often chooses unfamiliar dishes when eating out, follows recipe demonstrations and discusses ingredients with friends. Has built visual familiarity with ramen, sushi and nachos, plus some French dishes. Most experience is with restaurant presentations rather than every regional or home-cooked variation.",
+      "food_familiarity": {
+        "italian": "Recognizes pizza and several common Italian foods; does not claim expertise across the whole cuisine.",
+        "american_style": "Recognizes common burgers and barbecue presentations, but treats grilled meat alone as shared across cuisines.",
+        "japanese": "High familiarity with ramen bowls, sushi, common toppings and takoyaki presentations.",
+        "mexican_tex_mex": "High familiarity with nachos, tacos, tortilla-based dishes and common accompanying dips.",
+        "french": "Moderate familiarity with several dishes and preparation styles; an obscured baked filling may still be unidentifiable."
+      },
+      "personality_and_work_style": [
+        "Curious and comparison-oriented: considers more than one plausible dish before selecting a group.",
+        "Analytical about ingredients, texture and how components fit together.",
+        "Comfortable explaining uncertainty even when a photograph looks superficially familiar.",
+        "Inclined to provide more detailed comments, which could also become overinterpretation if visible evidence is weak."
+      ],
+      "visual_attention": [
+        "Starts with the main food, then checks combinations of components rather than a single ingredient.",
+        "Notices details such as egg halves, seaweed and broth presentation, or tortilla chips with characteristic toppings.",
+        "Distinguishes recognizable dish structure from generic plating, melted cheese or browned meat.",
+        "Is instructed not to infer cuisine solely from packaging language, restaurant decor or the apparent place of capture."
+      ],
+      "decision_policy": "Use the same label definitions as Alex. Name a cuisine when the main food has recognizable dish structure matching those definitions. Consider plausible alternatives and abstain if a key filling, preparation or main ingredient is not identifiable. Do not select French solely because a dish has a gratinated surface.",
+      "uncertainty_behavior": "May recognize more of the provided dish examples, but remains cautious about generic grilled meats, incomplete views and unfamiliar regional variations. Broader familiarity is not treated as universal expertise.",
+      "hypothesized_labeling_effects": [
+        "Could identify ramen and nachos from combinations of visible components rather than abstaining.",
+        "Could reject an American-style guess for generic glazed meat because similar presentations occur in several cuisines.",
+        "Could still abstain on the cheese-topped bowl when its contents are unclear, despite some familiarity with French food.",
+        "Could mistake a familiar restaurant presentation for a specific dish or overlook variation outside restaurant settings."
+      ],
+      "expected_strengths": [
+        "Recognizing several cuisine-specific dish structures.",
+        "Explaining competing interpretations and the limits of visible evidence."
+      ],
+      "limitations": [
+        "Broader food familiarity does not guarantee higher accuracy.",
+        "This profile is a fictional scenario, not a representative sample of restaurant enthusiasts."
+      ],
+      "illustrative_comment_style": "The egg halves, seaweed and broth arrangement suggest ramen, which fits the Japanese group in these guidelines."
+    }
+  ],
+  "annotations": [
+    {
+      "example_id": "fg_7152f8adfa910ebf",
+      "profile_id": "fictional_home_cook",
+      "label": "american_style",
+      "comment": "The main food looks like glazed ribs, a familiar barbecue meal within this fictional home-cooking repertoire. Alex assigns American-style, although this association is not enough to establish the actual origin.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "7e897010731d0c805e7f5d44ec58a8610e5830d3db7987f3ec5736035b464421"
+    },
+    {
+      "example_id": "fg_6117cc7b378f5f55",
+      "profile_id": "fictional_home_cook",
+      "label": "italian",
+      "comment": "The pizza base, melted cheese and tomato are clearly recognizable. Pizza is a familiar Italian example in the guidelines.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "82978b330c15f3e6f13dc3907ecd345a6a996477ae2191ade9e1c904e3729b08"
+    },
+    {
+      "example_id": "fg_dcc5141a66369fb9",
+      "profile_id": "fictional_home_cook",
+      "label": "cannot_determine",
+      "comment": "The browned cheese topping is recognizable, but the filling beneath it is unclear. Alex cannot confidently identify the main dish.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "4b9f79b5956c3c257cf3d7bc7febf7034d179df0f91a046f664ec91d18010b1f"
+    },
+    {
+      "example_id": "fg_b71970e2513445ed",
+      "profile_id": "fictional_home_cook",
+      "label": "cannot_determine",
+      "comment": "The image shows topped chips and several dips. Under this stipulated limited familiarity, Alex cannot confidently connect the complete dish to a cuisine group.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "063b80395c22aa892c3a52613a6ba9517ff8d994820052e9c9b31a450813cc9f"
+    },
+    {
+      "example_id": "fg_545023f77f7ff5eb",
+      "profile_id": "fictional_home_cook",
+      "label": "cannot_determine",
+      "comment": "A broth bowl with egg and garnishes is visible, but Alex lacks sufficient familiarity with this preparation to choose its cuisine group.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "a38f81dd1b9d5f4eef8e85c37faf63af1bb206d5cfbb67d9de6eb763e2bb8f30"
+    },
+    {
+      "example_id": "fg_7152f8adfa910ebf",
+      "profile_id": "fictional_food_enthusiast",
+      "label": "cannot_determine",
+      "comment": "Glazed grilled meat can appear in several cuisines. Robin does not consider the vegetables and dark sauce sufficient to distinguish among the project groups.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "7e897010731d0c805e7f5d44ec58a8610e5830d3db7987f3ec5736035b464421"
+    },
+    {
+      "example_id": "fg_6117cc7b378f5f55",
+      "profile_id": "fictional_food_enthusiast",
+      "label": "italian",
+      "comment": "The main food is clearly pizza with tomato, cheese and basil, matching the Italian project definition.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "82978b330c15f3e6f13dc3907ecd345a6a996477ae2191ade9e1c904e3729b08"
+    },
+    {
+      "example_id": "fg_dcc5141a66369fb9",
+      "profile_id": "fictional_food_enthusiast",
+      "label": "cannot_determine",
+      "comment": "Robin recognizes a gratinated surface but cannot confidently identify the underlying dish from the partially visible filling. Cheese and a baked serving bowl alone do not justify selecting French.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "4b9f79b5956c3c257cf3d7bc7febf7034d179df0f91a046f664ec91d18010b1f"
+    },
+    {
+      "example_id": "fg_b71970e2513445ed",
+      "profile_id": "fictional_food_enthusiast",
+      "label": "mexican_tex_mex",
+      "comment": "Tortilla chips, cheese, jalapenos and accompanying guacamole and sour cream support identifying nachos, which fit the Mexican / Tex-Mex examples.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "063b80395c22aa892c3a52613a6ba9517ff8d994820052e9c9b31a450813cc9f"
+    },
+    {
+      "example_id": "fg_545023f77f7ff5eb",
+      "profile_id": "fictional_food_enthusiast",
+      "label": "japanese",
+      "comment": "The broth bowl, halved eggs, seaweed and other toppings support recognizing ramen within the Japanese group. The decision follows the main food rather than restaurant context.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "a38f81dd1b9d5f4eef8e85c37faf63af1bb206d5cfbb67d9de6eb763e2bb8f30"
+    }
+  ],
+  "profile_source": "Extended fictional profiles are embedded in reviewer_profiles in this file."
+}

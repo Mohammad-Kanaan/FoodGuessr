@@ -59,6 +59,9 @@ def main():
                         help='Also prepare 25 evaluation images and GitHub URL tasks, using this branch or full commit SHA.')
     parser.add_argument('--github-repo', default='Mohammad-Kanaan/FoodGuessr',
                         help='Public GitHub owner/repository used with --github-ref.')
+    parser.add_argument('--github-image-path', default='annotation/main/images',
+                        choices=['annotation/main/images', 'annotation/images'],
+                        help='Image path in the referenced GitHub commit; use annotation/images for the original sample commit.')
     args = parser.parse_args()
     if args.github_ref and (not re.fullmatch(r'[A-Za-z0-9._-]+/[A-Za-z0-9._-]+', args.github_repo)
                             or not re.fullmatch(r'[A-Za-z0-9._-]+', args.github_ref)):
@@ -126,7 +129,7 @@ def main():
             'seed': args.seed, 'manifest_sha256': manifest_hash})
 
     for phase, records in tasks.items():
-        save_or_verify(OUTPUT / f'{phase}_tasks.json',
+        save_or_verify(OUTPUT / phase / f'{phase}_tasks.json',
                        (json.dumps(records, indent=2) + '\n').encode('utf-8'))
     buffer = io.StringIO(newline='')
     writer = csv.DictWriter(buffer, fieldnames=list(reference[0]), lineterminator='\n')
@@ -142,18 +145,18 @@ def main():
             content = (DATA / f'annotation_images/{identifier}.jpg').read_bytes()
             if sha256(content) != row['display_sha256']:
                 raise ValueError(f'Display image changed: {identifier}')
-            save_or_verify(OUTPUT / 'images' / f'{identifier}.jpg', content)
+            save_or_verify(OUTPUT / 'main' / 'images' / f'{identifier}.jpg', content)
             github_tasks.append({'data': {'example_id': identifier,
                 'image': f'https://raw.githubusercontent.com/{args.github_repo}/{args.github_ref}'
-                         f'/annotation/images/{identifier}.jpg'}})
+                         f'/{args.github_image_path}/{identifier}.jpg'}})
         if len(github_tasks) != 25:
             raise ValueError('Expected exactly 25 evaluation tasks.')
         # An explicit --github-ref may update URLs; selected IDs and image bytes stay fixed.
-        output = OUTPUT / 'main_tasks_github.json'
+        output = OUTPUT / 'main' / 'main_tasks_github.json'
         temporary = output.with_suffix('.json.part')
         temporary.write_text(json.dumps(github_tasks, indent=2) + '\n', encoding='utf-8')
         temporary.replace(output)
-        print('GitHub-ready: 25 evaluation images in annotation/images/ and main_tasks_github.json.')
+        print('GitHub-ready: 25 evaluation images in annotation/main/images/ and main/main_tasks_github.json.')
         print('GitHub ref:', args.github_ref, '| repository:', args.github_repo)
         print('These URLs become available only after the images are pushed to the public repository.')
     print('Ready: 5 pilot tasks and 30 main tasks (25 evaluation + 5 control candidates).')

@@ -130,6 +130,108 @@ explicit default; changing the seed in an existing dataset folder is rejected.
 This repository is self-contained. The notebooks read `data/manifest.csv`, with
 `image_path` interpreted relative to `data/`.
 
+## Annotation and quality evaluation
+
+The completed annotation work is an **AI-generated fictional-profile simulation**:
+the same assistant produced two role responses for each of five pilot images and
+five role responses for each of 25 main images. These are not independent human
+judgments. Human annotation collection has not been performed; this repository
+does not claim that the simulation fulfills a human-annotation requirement.
+
+| Material | Pilot | Main |
+|---|---|---|
+| Profile definitions | [Alex and Robin](annotation/pilot/ai_profiled_pilot.json) | [Five AI profiles](annotation/main/ai_profiles.json) |
+| Saved AI responses | [Pilot responses](annotation/pilot/ai_profiled_pilot.json) | [125 main responses](annotation/main/ai_annotations.json) |
+| Label Studio import | [Pilot prediction import](annotation/pilot/ai_pilot_labelstudio_import.json) | [Main annotated import](annotation/main/ai_main_labelstudio_import.json) |
+| Exported results | [Pilot export](annotation/pilot/pilot_tasks_export.json) | [Main export](annotation/main/main_tasks_export.json) |
+| Executed analysis | [Pilot quality notebook](food_annotation_quality.ipynb) | [Main quality notebook](food_main_annotation_quality.ipynb) |
+| Machine-readable findings | [Pilot summary](annotation/pilot/pilot_quality_summary.json) | [Main summary](annotation/main/main_quality_summary.json) |
+| Hosted projects (login may be required) | [Pilot project 45](https://labelstudio.marcosbaez.com/projects/45/data) | [Main project 46](https://labelstudio.marcosbaez.com/projects/46/data) |
+
+The shared [annotation specification](annotation/specification.md) contains label
+definitions, decision rules, examples, the pilot review and guideline revisions.
+The [Label Studio interface](annotation/label_config.xml) provides one image,
+six single-choice responses (five cuisines plus Cannot determine), expandable
+instructions and an optional comment. The specification distinguishes the performed
+simulation from an unperformed human-study alternative.
+
+### Reproduce the local analysis
+
+After downloading the dataset, prepare the fixed validation sample:
+
+```powershell
+py annotation/prepare_tasks.py
+```
+
+This selects five pilot items, 25 main evaluation items and five control candidates.
+It regenerates the private `annotation/reference.csv` and display images under
+`data/annotation_images/`. Reference labels and control identities are excluded
+from annotator-facing tasks. Control candidates require review and were not used
+in the completed main simulation. Pilot and main evaluation images are distinct;
+the final test set remains reserved.
+
+Run all cells in `food_annotation_quality.ipynb` and then
+`food_main_annotation_quality.ipynb`. Both read the committed export snapshots
+without contacting Label Studio. Their tables, review figures, explanations and
+summary JSON files are saved for inspection without rerunning. The main notebook
+verifies imported responses against the authored AI results and checks image/profile
+hashes. It measures raw pairwise agreement, reference matching and abstentions,
+flags disagreements and insufficient evidence, and compares aggregation coverage.
+Rerunning the analysis reproduces calculations from saved judgments, not a new
+independent generation of the AI labels.
+
+### Label Studio access and recreation
+
+The main project's 25 display images are committed under `annotation/main/images/`.
+The [unlabeled URL tasks](annotation/main/main_tasks_github.json) point to the exact
+image commit, so local folder reorganization does not break their URLs. Import
+this file into an empty project to start new labeling, or import
+`annotation/main/ai_main_labelstudio_import.json` to recreate the recorded AI
+simulation. Choose one task import, then paste `annotation/label_config.xml` into
+Labeling Setup. Importing both files creates duplicate tasks. Each imported AI
+annotation comment identifies its profile and explicitly states its AI origin.
+The importing account does not represent five separate annotators.
+
+To regenerate the existing public image sample and its original pinned URLs:
+
+```powershell
+py annotation/prepare_tasks.py --github-ref d171e6097ccac7182bd3db1abc0d98f185a58fca --github-image-path annotation/images
+```
+
+New commits containing images under the reorganized layout use the default
+`--github-image-path annotation/main/images`. Forks can set
+`--github-repo owner/repository`. URLs must refer to a public commit containing the
+images. The original `annotation/main/main_tasks.json` instead contains 30
+local-file tasks, including unreviewed controls; it requires local-file serving.
+
+For pilot recreation on a shared server, upload the five neutral pilot images
+identified by `annotation/pilot/pilot_tasks.json`. The
+[pilot helper](annotation/pilot/add_ai_annotations.py) can attach marked AI
+annotations to existing tasks using `--as-annotations --apply`, or export them
+using `--export`. It previews writes by default and prompts for your server,
+project and token. Tokens are not saved. Defaults refer to the original pilot task
+IDs; use actual IDs in a new installation. See the specification for details.
+Public export snapshots omit unnecessary account metadata; original raw exports
+remain local and ignored by Git. Judge identity in the analysis is the AI profile
+marker, not a user account. Raw exports should be reviewed before publication.
+
+### Annotation results and limits
+
+The pilot roles match on two of five responses (40%), including a shared abstention;
+four images are flagged. The main simulation contains 125 marked AI annotations,
+zero predictions and **76.8% raw pairwise agreement** across ten profile pairs.
+Matching abstentions contribute to this score; the comparisons are not independent.
+Eighteen of 25 images are flagged for disagreement or abstention. Two images contain
+no visible food and remain in the batch rather than being silently replaced.
+
+Majority voting requires at least three of five cuisine votes and resolves 16/25
+images (64% coverage). Unanimous cuisine agreement resolves 7/25 (28%). Both match
+all dataset references on resolved items, but unresolved items lower all-item
+reference matching to 64% and 28%. Dataset references are not independently
+adjudicated gold labels. These results do not establish human agreement, causal
+quality improvements or general cuisine-recognition accuracy. Human feedback,
+human adjudication and control review remain pending.
+
 ## Current validation results
 
 The analysis verified 10,000 readable images, with no checksum mismatches or
@@ -166,5 +268,7 @@ those dishes rather than general cuisine recognition for unseen dishes.
 Food-101: Lukas Bossard, Matthieu Guillaumin and Luc Van Gool, *Food-101 — Mining
 Discriminative Components with Random Forests*, ECCV 2014. Images originate from
 Foodspotting; downloading does not give this project ownership of their copyright.
-Keep dataset images out of the code repository and consult the source's terms
-before redistribution. Any future code license applies to our code, not the images.
+The full dataset remains excluded from the code repository; the 25 selected
+annotation display images are the small hosted sample described above. Their
+inclusion does not transfer copyright or apply a code license to them. Consult
+the source's terms before further redistribution.

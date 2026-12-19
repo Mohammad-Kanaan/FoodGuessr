@@ -1,0 +1,67 @@
+{
+  "study_type": "AI-generated fictional-profile pilot simulation",
+  "human_annotation_records": 0,
+  "independent_reviewers": false,
+  "prior_response_exposure": true,
+  "items": 5,
+  "predictions": 0,
+  "ai_annotation_records": 10,
+  "unique_ai_responses": 10,
+  "raw_response_agreement": 0.4,
+  "review_flagged_items": 4,
+  "profile_metrics": [
+    {
+      "model": "AI_RP_Alex",
+      "reference_matches": 2,
+      "items": 5,
+      "reference_match_rate": 0.4,
+      "abstentions": 3,
+      "cuisine_response_coverage": 0.4,
+      "reference_match_on_decided": 1.0
+    },
+    {
+      "model": "AI_RP_Robin",
+      "reference_matches": 3,
+      "items": 5,
+      "reference_match_rate": 0.6,
+      "abstentions": 2,
+      "cuisine_response_coverage": 0.6,
+      "reference_match_on_decided": 1.0
+    }
+  ],
+  "aggregation_metrics": [
+    {
+      "rule": "available_vote",
+      "resolved_images": 4,
+      "coverage": 0.8,
+      "reference_match_all_items": 0.8,
+      "reference_match_on_resolved": 1.0
+    },
+    {
+      "rule": "strict_consensus",
+      "resolved_images": 1,
+      "coverage": 0.2,
+      "reference_match_all_items": 0.2,
+      "reference_match_on_resolved": 1.0
+    }
+  ],
+  "export_sha256": "d25da872cbaac5ee1510f6a07a59176ffc0c3ae4500f76fd8e77313d4feef4d1",
+  "reference_sha256": "403b194ce2b90d23961e551df32757dda700d9a595de6b6faa45c600715a0d9a",
+  "human_pilot_feedback_collected": false,
+  "test_set_used": false,
+  "display_images_checked": 5,
+  "display_hashes_match": true,
+  "item_review_origin": "assistant review of saved AI rationales, images and researcher references",
+  "reviewed_task_ids": [
+    304,
+    305,
+    306,
+    307,
+    308
+  ],
+  "prospective_guideline_version": 3,
+  "guideline_revision_retested": false,
+  "reviewed_local_interface_sha256": "167b9723bb41636d9e28960d8ed96e006eb5b507de8d3839b6106dbf6f6e7799",
+  "conservative_acceptance_rule": "strict_consensus",
+  "pilot_labels_changed": false
+}

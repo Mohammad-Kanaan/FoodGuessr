@@ -1,0 +1,71 @@
+<View>
+  <Header value="FoodGuessr — Cuisine Annotation" size="3"/>
+  <Text name="instructions" value="Look at the main visible food and choose exactly one cuisine group. If the evidence is unclear, the food is unfamiliar, or no group fits, choose Cannot determine. Work independently without searching or using model predictions." selectionEnabled="false"/>
+
+  <Collapse>
+    <Panel value="Label definitions and examples">
+      <View style="padding: 4px 12px 12px;">
+        <View style="margin-bottom: 16px;">
+          <Header value="Italian" size="5"/>
+          <Text name="italian_definition" value="Foods associated with Italian cuisine, such as pizza, lasagna, risotto and tiramisu." selectionEnabled="false"/>
+        </View>
+        <View style="margin-bottom: 16px;">
+          <Header value="Japanese" size="5"/>
+          <Text name="japanese_definition" value="Foods associated with Japanese cuisine, such as sushi, sashimi, ramen and takoyaki." selectionEnabled="false"/>
+        </View>
+        <View style="margin-bottom: 16px;">
+          <Header value="French" size="5"/>
+          <Text name="french_definition" value="Foods associated with French cuisine, such as escargots, macarons, crème brûlée and French onion soup." selectionEnabled="false"/>
+        </View>
+        <View style="margin-bottom: 16px;">
+          <Header value="Mexican / Tex-Mex" size="5"/>
+          <Text name="mexican_definition" value="Foods associated with Mexican or Tex-Mex cooking, such as tacos, guacamole, nachos and chicken quesadillas." selectionEnabled="false"/>
+        </View>
+        <View>
+          <Header value="American-style" size="5"/>
+          <Text name="american_definition" value="Foods grouped here as American-style, such as hamburgers, hot dogs, baby back ribs and pulled pork sandwiches." selectionEnabled="false"/>
+        </View>
+      </View>
+    </Panel>
+    <Panel value="Difficult cases">
+      <View style="padding: 4px 12px 12px;">
+        <View style="margin-bottom: 16px;">
+          <Header value="1. Identify the main food" size="5"/>
+          <Text name="main_food_rule" value="Judge the main food rather than side dishes or drinks. If equally prominent foods suggest different groups and neither is clearly the main food, choose Cannot determine." selectionEnabled="false"/>
+        </View>
+        <View style="margin-bottom: 16px;">
+          <Header value="2. Use Cannot determine when evidence is insufficient" size="5"/>
+          <Text name="evidence_rule" value="Packaging language, signs and restaurant decoration alone do not identify cuisine. If blur, darkness or unfamiliar food prevents a reasonable judgment, choose Cannot determine rather than guessing." selectionEnabled="false"/>
+          <Text name="recognizable_dish_rule" value="Use the listed cuisine mapping when the main dish is recognizable. Grilled meat, an egg in broth or browned cheese alone does not establish the dish or cuisine. If the main food remains unclear, choose Cannot determine." selectionEnabled="false"/>
+        </View>
+        <View style="margin-bottom: 16px;">
+          <Header value="3. Examples" size="5"/>
+          <View style="margin-bottom: 8px;">
+            <Text name="boundary_example_sushi" value="• Recognizable sushi rolls: Japanese." selectionEnabled="false"/>
+          </View>
+          <View style="margin-bottom: 8px;">
+            <Text name="boundary_example_burger" value="• A hamburger with side salad: American-style." selectionEnabled="false"/>
+          </View>
+          <Text name="boundary_example_unclear" value="• Unidentifiable food balls or packages whose contents cannot be identified: Cannot determine." selectionEnabled="false"/>
+        </View>
+        <View>
+          <Header value="4. Image loading problems" size="5"/>
+          <Text name="technical_rule" value="If the image does not load, report the task to the organizer and retry after it is fixed. Do not submit a cuisine judgment for a loading error." selectionEnabled="false"/>
+        </View>
+      </View>
+    </Panel>
+  </Collapse>
+
+  <Image name="image" value="$image" width="100%" maxWidth="650px"/>
+  <Header value="Which cuisine group best fits the main visible food?" size="4"/>
+  <Choices name="label" toName="image" choice="single-radio" required="true" showInline="false">
+    <Choice value="Italian" alias="italian"/>
+    <Choice value="Japanese" alias="japanese"/>
+    <Choice value="French" alias="french"/>
+    <Choice value="Mexican / Tex-Mex" alias="mexican_tex_mex"/>
+    <Choice value="American-style" alias="american_style"/>
+    <Choice value="Cannot determine" alias="cannot_determine"/>
+  </Choices>
+  <Header value="Optional comment: what made this image difficult (for example, unfamiliar food, obscured main food or insufficient cues)?" size="5"/>
+  <TextArea name="comment" toName="image" rows="2" maxSubmissions="1" editable="true" required="false" placeholder="Brief explanation or feedback (optional)"/>
+</View>

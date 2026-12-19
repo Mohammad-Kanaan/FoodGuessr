@@ -1,5 +1,11 @@
 # Keep source code, documentation, and small reproducibility manifests on GitHub.
 data/images/
+data/annotation_images/
+# Researcher-only mapping: regenerate locally; keep hidden during annotation.
+annotation/reference.csv
+# Keep raw server exports private; publish the reviewed, sanitized snapshots.
+annotation/.private/
+annotation/**/project-*-at-*.json
 data/*.tar.gz
 data/*.part
 data/**/*.part

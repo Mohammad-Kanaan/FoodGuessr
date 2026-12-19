@@ -1,0 +1,1281 @@
+{
+  "schema_version": 1,
+  "simulation_run": "main_five_profile_simulation",
+  "status": "125 AI role responses generated from visual review; not a Label Studio server export",
+  "annotation_origin": "AI-generated fictional-profile simulation",
+  "human_annotators_represented": 0,
+  "independent_reviewers": false,
+  "prior_response_exposure": true,
+  "generation_note": "One assistant viewed all 25 local JPEGs and authored all five role responses in one conversation. The roles did not run as isolated agents, independent people or independent model calls. Serialization used supplied decisions, not dataset-reference lookup.",
+  "reference_exposure_note": "Project reference metadata has appeared during earlier preparation in this conversation. The main reference CSV was not consulted to choose labels during this labeling pass; blinding is not claimed. Pilot responses and shared image reasoning remained in context.",
+  "interpretation": "Outputs express stipulated fictional familiarity and decision styles. Differences do not establish causes, real annotator reliability or human agreement. No target agreement, accuracy or class balance was imposed.",
+  "guideline_version": 3,
+  "profiles_file": "ai_profiles.json",
+  "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478",
+  "task_file": "main_tasks_github.json",
+  "task_file_sha256": "204d5f4b98a457fcfcb2a3cfcfc9a3583b2a4c1d7fd047afcdb53e7676fad0e8",
+  "image_count": 25,
+  "profiles_per_image": 5,
+  "response_count": 125,
+  "control_candidates_included": false,
+  "reference_labels_used_as_annotations": false,
+  "reviewer_profile_ids": [
+    "AI_RP_Alex",
+    "AI_RP_Robin",
+    "AI_RP_Mina",
+    "AI_RP_Sam",
+    "AI_RP_Casey"
+  ],
+  "annotations": [
+    {
+      "example_id": "fg_9aa605863002f55f",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "cannot_determine",
+      "comment": "The browned topping and dark pieces are visible, but I cannot identify the main food underneath.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "28023e211b197043b9c17928deb91af7ccf068fa3da7ef7e149d501d5bde503c",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_9aa605863002f55f",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "cannot_determine",
+      "comment": "A herb-covered gratinated preparation is visible; the contents are too unclear to identify a specific dish.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "28023e211b197043b9c17928deb91af7ccf068fa3da7ef7e149d501d5bde503c",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_9aa605863002f55f",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "cannot_determine",
+      "comment": "I recognize a browned surface, but the filling is not clear. A crust alone does not establish a cuisine.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "28023e211b197043b9c17928deb91af7ccf068fa3da7ef7e149d501d5bde503c",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_9aa605863002f55f",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "cannot_determine",
+      "comment": "The dish is covered in sauce and topping, so I cannot identify the main food from its structure.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "28023e211b197043b9c17928deb91af7ccf068fa3da7ef7e149d501d5bde503c",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_9aa605863002f55f",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "cannot_determine",
+      "comment": "The topping obscures much of the main food; the remaining dark pieces do not support a reliable dish identification.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "28023e211b197043b9c17928deb91af7ccf068fa3da7ef7e149d501d5bde503c",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_492b845f888c70b4",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "cannot_determine",
+      "comment": "The food has a browned cheese covering, but I cannot tell which main dish is underneath.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "6dc3eae22e71480cb68a5683341fd4f3973a605e8ccfae61b7761f96daa101ad",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_492b845f888c70b4",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "cannot_determine",
+      "comment": "The oval baked dish is topped with cheese and herbs; neither that surface nor the bread identifies its contents.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "6dc3eae22e71480cb68a5683341fd4f3973a605e8ccfae61b7761f96daa101ad",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_492b845f888c70b4",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "cannot_determine",
+      "comment": "The cheese crust is clear, but the underlying preparation is not. I cannot identify a cuisine from the crust.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "6dc3eae22e71480cb68a5683341fd4f3973a605e8ccfae61b7761f96daa101ad",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_492b845f888c70b4",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "cannot_determine",
+      "comment": "I can see the baked surface and toast, but not a recognizable main-food structure beneath the topping.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "6dc3eae22e71480cb68a5683341fd4f3973a605e8ccfae61b7761f96daa101ad",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_492b845f888c70b4",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "cannot_determine",
+      "comment": "Most of the dish is hidden under a browned layer. The side toast does not resolve its identity.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "6dc3eae22e71480cb68a5683341fd4f3973a605e8ccfae61b7761f96daa101ad",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_e827c5ad53ba366b",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "american_style",
+      "comment": "A sausage in a split long bun is clearly recognizable as a hot dog, an American-style example in the guidelines.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "2e1c3adc08cc43a7b815ecbcde4734a7d95f000cca5153894e92a72ff6054cb4",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_e827c5ad53ba366b",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "american_style",
+      "comment": "The visible sausage and split bun identify a hot dog; the drink branding is not needed for this decision.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "2e1c3adc08cc43a7b815ecbcde4734a7d95f000cca5153894e92a72ff6054cb4",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_e827c5ad53ba366b",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "american_style",
+      "comment": "The complete sausage-in-bun structure is recognizable as a hot dog, matching the American-style mapping.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "2e1c3adc08cc43a7b815ecbcde4734a7d95f000cca5153894e92a72ff6054cb4",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_e827c5ad53ba366b",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "american_style",
+      "comment": "The main food is clearly a hot dog in a long bun. I am labeling that structure rather than the condiments.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "2e1c3adc08cc43a7b815ecbcde4734a7d95f000cca5153894e92a72ff6054cb4",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_e827c5ad53ba366b",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "american_style",
+      "comment": "Enough of the sausage and split bun is visible to identify a hot dog; the packaging does not determine the label.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "2e1c3adc08cc43a7b815ecbcde4734a7d95f000cca5153894e92a72ff6054cb4",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_0d4ff1f856946a52",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "italian",
+      "comment": "The crust, tomato and melted cheese clearly identify pizza, which maps to Italian in this project.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "53f8799393ee129ee7616ab3c4b5a5b2f9e6b8c806518b9a190e3dc65c1734f0",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_0d4ff1f856946a52",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "italian",
+      "comment": "The baked pizza base and tomato-cheese topping remain recognizable despite the leaves on top.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "53f8799393ee129ee7616ab3c4b5a5b2f9e6b8c806518b9a190e3dc65c1734f0",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_0d4ff1f856946a52",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "italian",
+      "comment": "The raised crust and topped baked base identify pizza; the greens do not obscure the dish structure.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "53f8799393ee129ee7616ab3c4b5a5b2f9e6b8c806518b9a190e3dc65c1734f0",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_0d4ff1f856946a52",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "italian",
+      "comment": "The main structure is a pizza base with tomato and cheese, matching the Italian example.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "53f8799393ee129ee7616ab3c4b5a5b2f9e6b8c806518b9a190e3dc65c1734f0",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_0d4ff1f856946a52",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "italian",
+      "comment": "Although the view is close and partly covered by leaves, the crust and topped base clearly identify pizza.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "53f8799393ee129ee7616ab3c4b5a5b2f9e6b8c806518b9a190e3dc65c1734f0",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_ca466bbca1b064a9",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "japanese",
+      "comment": "The foreground food consists of sliced rice rolls with filling and fish on top. I recognize sushi despite the dim setting.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "e9f98fc8582bd333e0e333c4c28811f1482f90c75c585e2de347cf3899d2d5a0",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_ca466bbca1b064a9",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "japanese",
+      "comment": "The cut rice rolls and fish-topped pieces identify sushi; the person and restaurant setting are not the evidence.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "e9f98fc8582bd333e0e333c4c28811f1482f90c75c585e2de347cf3899d2d5a0",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_ca466bbca1b064a9",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "japanese",
+      "comment": "The foreground rolls have a clear rice-and-filling structure that I recognize as sushi, a listed Japanese example.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "e9f98fc8582bd333e0e333c4c28811f1482f90c75c585e2de347cf3899d2d5a0",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_ca466bbca1b064a9",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "japanese",
+      "comment": "The repeated cut rice rolls are recognizable as sushi. I am using the food rather than the preparation area behind it.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "e9f98fc8582bd333e0e333c4c28811f1482f90c75c585e2de347cf3899d2d5a0",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_ca466bbca1b064a9",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "japanese",
+      "comment": "The foreground is dark, but the sliced rice rolls remain identifiable as sushi; imperfect lighting does not require abstention.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "e9f98fc8582bd333e0e333c4c28811f1482f90c75c585e2de347cf3899d2d5a0",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_4f26ca93b574421e",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "cannot_determine",
+      "comment": "Only a restaurant sign and lights are visible. There is no main food to classify.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "6484f7b24f50a57d97c33674bad626af6db3a40b1f98e4b67823c68bd5aa736d",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_4f26ca93b574421e",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "cannot_determine",
+      "comment": "There is no visible food. The writing and restaurant name cannot be used as sole cuisine evidence.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "6484f7b24f50a57d97c33674bad626af6db3a40b1f98e4b67823c68bd5aa736d",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_4f26ca93b574421e",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "cannot_determine",
+      "comment": "The image shows signage rather than a dish, so I cannot make a food-based cuisine judgment.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "6484f7b24f50a57d97c33674bad626af6db3a40b1f98e4b67823c68bd5aa736d",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_4f26ca93b574421e",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "cannot_determine",
+      "comment": "No meal or identifiable food is visible; I cannot label a cuisine from the sign.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "6484f7b24f50a57d97c33674bad626af6db3a40b1f98e4b67823c68bd5aa736d",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_4f26ca93b574421e",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "cannot_determine",
+      "comment": "The frame contains a sign and ceiling fixtures, with no identifiable food. Its lettering is not a valid substitute.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "6484f7b24f50a57d97c33674bad626af6db3a40b1f98e4b67823c68bd5aa736d",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_e1d26497cf8a5cda",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "japanese",
+      "comment": "The cut rice rolls with visible fillings and fish are recognizable as sushi, matching the Japanese example.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "52ef3dbd36d5e5ef2ddfedaa61910187ee690a6ca59e459940a9fe1583df0ce8",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_e1d26497cf8a5cda",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "japanese",
+      "comment": "The rice rolls, fillings and fish-topped pieces form a recognizable sushi assortment, mapped here to Japanese.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "52ef3dbd36d5e5ef2ddfedaa61910187ee690a6ca59e459940a9fe1583df0ce8",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_e1d26497cf8a5cda",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "japanese",
+      "comment": "The sliced rolls show the familiar rice-and-filling pattern of sushi; the varied coatings do not change that identification.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "52ef3dbd36d5e5ef2ddfedaa61910187ee690a6ca59e459940a9fe1583df0ce8",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_e1d26497cf8a5cda",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "japanese",
+      "comment": "The main foods are clearly sliced sushi rolls, so I choose the Japanese group in the shared definitions.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "52ef3dbd36d5e5ef2ddfedaa61910187ee690a6ca59e459940a9fe1583df0ce8",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_e1d26497cf8a5cda",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "japanese",
+      "comment": "The full roll structures are visible and recognizable as sushi despite different toppings and coatings.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "52ef3dbd36d5e5ef2ddfedaa61910187ee690a6ca59e459940a9fe1583df0ce8",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_354e7103d61ba60a",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "cannot_determine",
+      "comment": "I can see topped chips and a dip, but I cannot confidently identify the complete dish within this limited familiarity.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "f0fcb2ad28b467eec3ce99f0f302f5dafc95a300a8cb24cb7c731bc21898d4f0",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_354e7103d61ba60a",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "mexican_tex_mex",
+      "comment": "Tortilla chips layered with melted cheese and sliced peppers form recognizable nachos, a Mexican / Tex-Mex example.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "f0fcb2ad28b467eec3ce99f0f302f5dafc95a300a8cb24cb7c731bc21898d4f0",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_354e7103d61ba60a",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "cannot_determine",
+      "comment": "The chips, melted topping and dip are visible, but I am not sufficiently familiar with the complete preparation to identify it.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "f0fcb2ad28b467eec3ce99f0f302f5dafc95a300a8cb24cb7c731bc21898d4f0",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_354e7103d61ba60a",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "mexican_tex_mex",
+      "comment": "The chip base and melted-cheese topping identify nachos. The dip supports that reading but does not decide the label alone.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "f0fcb2ad28b467eec3ce99f0f302f5dafc95a300a8cb24cb7c731bc21898d4f0",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_354e7103d61ba60a",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "mexican_tex_mex",
+      "comment": "The visible plate of cheese-topped tortilla chips is recognizable as nachos, rather than a cuisine inferred only from the dip.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "f0fcb2ad28b467eec3ce99f0f302f5dafc95a300a8cb24cb7c731bc21898d4f0",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_28f47fca18e876fb",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "cannot_determine",
+      "comment": "The food beneath the leaves looks creamy, but I cannot identify the main dish from this presentation.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "8193f0994c84ed172031dd0a9b01eeec517ab16329573892fe1e80d2d722087f",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_28f47fca18e876fb",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "cannot_determine",
+      "comment": "There are pale grain-like pieces, mushrooms and greens in a creamy sauce, but the main preparation is not clear enough to name confidently.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "8193f0994c84ed172031dd0a9b01eeec517ab16329573892fe1e80d2d722087f",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_28f47fca18e876fb",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "cannot_determine",
+      "comment": "The sauce and greens obscure the underlying preparation, and I cannot confidently distinguish the main dish.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "8193f0994c84ed172031dd0a9b01eeec517ab16329573892fe1e80d2d722087f",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_28f47fca18e876fb",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "cannot_determine",
+      "comment": "I can see a creamy mixture and leaves, but there is no familiar, identifiable main-food structure for me to map.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "8193f0994c84ed172031dd0a9b01eeec517ab16329573892fe1e80d2d722087f",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_28f47fca18e876fb",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "cannot_determine",
+      "comment": "The unusual plating and covering greens leave the main food insufficiently identifiable; the sauce alone does not establish a cuisine.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "8193f0994c84ed172031dd0a9b01eeec517ab16329573892fe1e80d2d722087f",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_74b22df86bb52ee0",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "cannot_determine",
+      "comment": "I see small filled sandwich-shaped sweets, but I do not confidently recognize their specific preparation.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "6ec4a9c859c2ad555b81bea461464abea1b77e541e1786012f1af7e24081a882",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_74b22df86bb52ee0",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "french",
+      "comment": "The rounded shells, ridged edges and filling identify macarons, mapped to French in the project definitions.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "6ec4a9c859c2ad555b81bea461464abea1b77e541e1786012f1af7e24081a882",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_74b22df86bb52ee0",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "french",
+      "comment": "The paired smooth shells, small feet and filling are characteristic of macarons, a familiar French baking example.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "6ec4a9c859c2ad555b81bea461464abea1b77e541e1786012f1af7e24081a882",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_74b22df86bb52ee0",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "cannot_determine",
+      "comment": "The colorful filled sweets are visible, but their specific identity is outside my confident dessert familiarity.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "6ec4a9c859c2ad555b81bea461464abea1b77e541e1786012f1af7e24081a882",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_74b22df86bb52ee0",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "french",
+      "comment": "The complete shell-and-filling structure is recognizable as macarons, rather than just generic colored cookies.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "6ec4a9c859c2ad555b81bea461464abea1b77e541e1786012f1af7e24081a882",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a77b3de19e232be8",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "cannot_determine",
+      "comment": "The plate contains sliced fish and seafood, but I cannot confidently identify the preparation well enough to select a group.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "ee0c6a32ea13381df1d32774874e205f83c7bc18bee297776a9a3f9937767aa6",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a77b3de19e232be8",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "japanese",
+      "comment": "The arranged raw fish slices and seafood identify a sashimi assortment, which maps to Japanese under these guidelines.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "ee0c6a32ea13381df1d32774874e205f83c7bc18bee297776a9a3f9937767aa6",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a77b3de19e232be8",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "cannot_determine",
+      "comment": "I can identify slices of fish, but not confidently distinguish the complete seafood preparation from other possible dishes.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "ee0c6a32ea13381df1d32774874e205f83c7bc18bee297776a9a3f9937767aa6",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a77b3de19e232be8",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "cannot_determine",
+      "comment": "The sliced seafood does not have the obvious rice-roll structure I know; I cannot confidently name this preparation.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "ee0c6a32ea13381df1d32774874e205f83c7bc18bee297776a9a3f9937767aa6",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a77b3de19e232be8",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "japanese",
+      "comment": "The conventional assortment of clearly visible raw fish slices is recognizable as sashimi within the Japanese project mapping.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "ee0c6a32ea13381df1d32774874e205f83c7bc18bee297776a9a3f9937767aa6",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_6d7cb6abd0fd84d1",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "cannot_determine",
+      "comment": "I can see a small browned dessert in a ramekin, but I cannot confidently identify which dessert it is.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "0dce893bd7e56bac726fe3e6d37e71edc04e79e936bb1924eb9bb69dd8ac834f",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_6d7cb6abd0fd84d1",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "french",
+      "comment": "The pale custard with a caramelized sugar surface in a ramekin is recognizable as creme brulee, mapped here to French.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "0dce893bd7e56bac726fe3e6d37e71edc04e79e936bb1924eb9bb69dd8ac834f",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_6d7cb6abd0fd84d1",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "french",
+      "comment": "The shallow custard and caramelized sugar crust identify creme brulee, a familiar baking preparation in the French examples.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "0dce893bd7e56bac726fe3e6d37e71edc04e79e936bb1924eb9bb69dd8ac834f",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_6d7cb6abd0fd84d1",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "cannot_determine",
+      "comment": "The browned top of this dessert is clear, but I do not confidently recognize the dessert from that surface alone.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "0dce893bd7e56bac726fe3e6d37e71edc04e79e936bb1924eb9bb69dd8ac834f",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_6d7cb6abd0fd84d1",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "french",
+      "comment": "The custard and caramelized sugar surface form a recognizable creme brulee presentation; the whole dessert is sufficiently visible.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "0dce893bd7e56bac726fe3e6d37e71edc04e79e936bb1924eb9bb69dd8ac834f",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_1a7ffdec9851651e",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "cannot_determine",
+      "comment": "The meat is coated in a dark glaze, but I cannot identify its cut or a distinctive dish. Rice and sauce do not settle the cuisine.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "184eb8d30d7044ca266ffea930e7c3a9aa90e9369e68fb110cec58f19e148093",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_1a7ffdec9851651e",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "cannot_determine",
+      "comment": "Glazed meat with rice and vegetables can fit several preparations; the visible food does not identify a specific listed dish.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "184eb8d30d7044ca266ffea930e7c3a9aa90e9369e68fb110cec58f19e148093",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_1a7ffdec9851651e",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "cannot_determine",
+      "comment": "The glossy sauce hides details of the meat, and the rice and vegetables do not establish which cuisine group fits.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "184eb8d30d7044ca266ffea930e7c3a9aa90e9369e68fb110cec58f19e148093",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_1a7ffdec9851651e",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "cannot_determine",
+      "comment": "The meat shape is partly hidden by glaze; I cannot confidently identify a familiar main dish from the side dishes.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "184eb8d30d7044ca266ffea930e7c3a9aa90e9369e68fb110cec58f19e148093",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_1a7ffdec9851651e",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "cannot_determine",
+      "comment": "The main meat preparation is insufficiently identifiable beneath the sauce. A familiar-looking plate layout is not enough.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "184eb8d30d7044ca266ffea930e7c3a9aa90e9369e68fb110cec58f19e148093",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a3c60162f5c8c4d1",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "japanese",
+      "comment": "The image includes clearly recognizable sushi rolls alongside sliced fish. The visible food supports the Japanese project group.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "cceaf7d6d1ea3f719e21b4ce16c6d43605c8bd705e24460f59513051f08c3488",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a3c60162f5c8c4d1",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "japanese",
+      "comment": "The cut sushi rolls and sliced salmon form a recognizable sushi-and-sashimi meal, both within the Japanese examples.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "cceaf7d6d1ea3f719e21b4ce16c6d43605c8bd705e24460f59513051f08c3488",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a3c60162f5c8c4d1",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "japanese",
+      "comment": "The rice rolls on the rear plate are recognizable as sushi, with sliced fish in front; the foods support the same project group.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "cceaf7d6d1ea3f719e21b4ce16c6d43605c8bd705e24460f59513051f08c3488",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a3c60162f5c8c4d1",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "japanese",
+      "comment": "The visible rice rolls identify sushi, and the accompanying fish does not suggest a conflicting main cuisine group.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "cceaf7d6d1ea3f719e21b4ce16c6d43605c8bd705e24460f59513051f08c3488",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a3c60162f5c8c4d1",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "japanese",
+      "comment": "Both plates show identifiable food: sushi rolls and sliced fish. Their recognizable preparation supports Japanese rather than the bottle label.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "cceaf7d6d1ea3f719e21b4ce16c6d43605c8bd705e24460f59513051f08c3488",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_adc98b295228076e",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "cannot_determine",
+      "comment": "The long food base is covered with crumbs and sauces, so I cannot identify the main filling or complete dish.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "7c8b34c23f57d9d9e13b839140231239da8444a114bf11b343d6bcb27ea9861e",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_adc98b295228076e",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "cannot_determine",
+      "comment": "The heavily covered elongated base could fit several foods; no identifiable sausage or other defining main component is visible.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "7c8b34c23f57d9d9e13b839140231239da8444a114bf11b343d6bcb27ea9861e",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_adc98b295228076e",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "cannot_determine",
+      "comment": "The toppings hide the filling and much of the base. I cannot determine the dish from the sauces and surface texture.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "7c8b34c23f57d9d9e13b839140231239da8444a114bf11b343d6bcb27ea9861e",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_adc98b295228076e",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "cannot_determine",
+      "comment": "Although the base is long, its main filling is obscured. Shape and sauce alone do not identify a hot dog or another familiar dish.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "7c8b34c23f57d9d9e13b839140231239da8444a114bf11b343d6bcb27ea9861e",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_adc98b295228076e",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "cannot_determine",
+      "comment": "Most identifying detail is covered by sauces and crumbs. The visible portion is insufficient to identify the main food.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "7c8b34c23f57d9d9e13b839140231239da8444a114bf11b343d6bcb27ea9861e",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_faa0319e3f8d6e11",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "italian",
+      "comment": "The thick crust, tomato sauce and melted cheese clearly identify a pizza, matching the Italian project example.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "d0a9f025ab8c7cc0b3794d1d3ec0416f44324fe6f0691ba2d41fb5e4d0f7d28a",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_faa0319e3f8d6e11",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "italian",
+      "comment": "The topped baked dough with a defined crust is recognizable as pizza despite the mixed vegetables and meat.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "d0a9f025ab8c7cc0b3794d1d3ec0416f44324fe6f0691ba2d41fb5e4d0f7d28a",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_faa0319e3f8d6e11",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "italian",
+      "comment": "The crust and tomato-cheese layer identify pizza; the varied toppings do not prevent that recognition.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "d0a9f025ab8c7cc0b3794d1d3ec0416f44324fe6f0691ba2d41fb5e4d0f7d28a",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_faa0319e3f8d6e11",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "italian",
+      "comment": "The main structure is a clearly visible pizza base, so I use the Italian mapping rather than individual toppings.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "d0a9f025ab8c7cc0b3794d1d3ec0416f44324fe6f0691ba2d41fb5e4d0f7d28a",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_faa0319e3f8d6e11",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "italian",
+      "comment": "The close crop still shows enough crust and topped base to identify pizza confidently under the project definitions.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "d0a9f025ab8c7cc0b3794d1d3ec0416f44324fe6f0691ba2d41fb5e4d0f7d28a",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_48fcb36a28001411",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "cannot_determine",
+      "comment": "The bread and greens are visible, but the filling is mostly hidden. A generic sandwich does not identify one cuisine group.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "3c8b918ca75271e2219e68ac3b84f1c2f60439ca927a6333cf5145412863db8b",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_48fcb36a28001411",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "cannot_determine",
+      "comment": "The bread conceals the main filling, so I cannot identify a particular listed sandwich or a cuisine from the bread alone.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "3c8b918ca75271e2219e68ac3b84f1c2f60439ca927a6333cf5145412863db8b",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_48fcb36a28001411",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "cannot_determine",
+      "comment": "I can see sliced bread and leaves but not the main filling; its hidden contents prevent a specific dish identification.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "3c8b918ca75271e2219e68ac3b84f1c2f60439ca927a6333cf5145412863db8b",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_48fcb36a28001411",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "cannot_determine",
+      "comment": "This is a sandwich, but the main filling is obscured. Sandwich familiarity does not make every sandwich American-style.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "3c8b918ca75271e2219e68ac3b84f1c2f60439ca927a6333cf5145412863db8b",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_48fcb36a28001411",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "cannot_determine",
+      "comment": "The bread covers the identifying contents. The visible sandwich shape alone is too generic to select a cuisine.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "3c8b918ca75271e2219e68ac3b84f1c2f60439ca927a6333cf5145412863db8b",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_2251be6cb278eee6",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "cannot_determine",
+      "comment": "No food is visible; a person and a branded balloon do not provide a main dish to classify.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "da54587a5880f3f2d0a0447462c2bb36ef68a6655943fe9adafa31896eb41a22",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_2251be6cb278eee6",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "cannot_determine",
+      "comment": "The image contains a person and restaurant branding but no visible food. Branding is not sufficient cuisine evidence.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "da54587a5880f3f2d0a0447462c2bb36ef68a6655943fe9adafa31896eb41a22",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_2251be6cb278eee6",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "cannot_determine",
+      "comment": "There is no identifiable meal in the frame, so I cannot make a food-based cuisine judgment.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "da54587a5880f3f2d0a0447462c2bb36ef68a6655943fe9adafa31896eb41a22",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_2251be6cb278eee6",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "cannot_determine",
+      "comment": "No main food is shown. I cannot infer a label from the balloon or surrounding scene.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "da54587a5880f3f2d0a0447462c2bb36ef68a6655943fe9adafa31896eb41a22",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_2251be6cb278eee6",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "cannot_determine",
+      "comment": "The frame contains no food to inspect. The printed restaurant name cannot replace visible dish evidence.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "da54587a5880f3f2d0a0447462c2bb36ef68a6655943fe9adafa31896eb41a22",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_4b5f07f2da5ef44a",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "cannot_determine",
+      "comment": "A browned dessert with a berry is visible, but I cannot confidently name the preparation from this view.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "7675fa51a1532feef9a8970962a7a5c5b6be5bec25dd23365ee645a3f95104cf",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_4b5f07f2da5ef44a",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "french",
+      "comment": "The custard in a shallow ramekin has a caramelized surface, supporting creme brulee under the French project mapping.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "7675fa51a1532feef9a8970962a7a5c5b6be5bec25dd23365ee645a3f95104cf",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_4b5f07f2da5ef44a",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "french",
+      "comment": "The caramelized crust over a shallow custard identifies creme brulee; the berry is a garnish rather than the basis for the label.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "7675fa51a1532feef9a8970962a7a5c5b6be5bec25dd23365ee645a3f95104cf",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_4b5f07f2da5ef44a",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "cannot_determine",
+      "comment": "I can see a small caramelized dessert, but I do not confidently recognize its specific preparation.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "7675fa51a1532feef9a8970962a7a5c5b6be5bec25dd23365ee645a3f95104cf",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_4b5f07f2da5ef44a",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "french",
+      "comment": "The complete ramekin dessert and its caramelized sugar surface are recognizable as creme brulee despite the warm lighting.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "7675fa51a1532feef9a8970962a7a5c5b6be5bec25dd23365ee645a3f95104cf",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a0c29f0b3346b3ef",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "cannot_determine",
+      "comment": "The pale dessert and browned surface are visible, but I cannot confidently identify the dessert by name.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "85e62763678d2720f7a87bf63b45f43c752561786ef8cd6fab1c3d630df206e3",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a0c29f0b3346b3ef",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "french",
+      "comment": "The pale custard and caramelized sugar crust identify creme brulee, which maps to French in this project.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "85e62763678d2720f7a87bf63b45f43c752561786ef8cd6fab1c3d630df206e3",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a0c29f0b3346b3ef",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "french",
+      "comment": "The exposed pale custard at the edge and thin browned sugar surface support recognizing creme brulee.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "85e62763678d2720f7a87bf63b45f43c752561786ef8cd6fab1c3d630df206e3",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a0c29f0b3346b3ef",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "cannot_determine",
+      "comment": "I do not confidently identify this dessert from its sugar-like browned top and pale interior.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "85e62763678d2720f7a87bf63b45f43c752561786ef8cd6fab1c3d630df206e3",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a0c29f0b3346b3ef",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "french",
+      "comment": "The custard is visible around the caramelized surface, making the dessert recognizable as creme brulee rather than only a generic browned dish.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "85e62763678d2720f7a87bf63b45f43c752561786ef8cd6fab1c3d630df206e3",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_abda801260a28d79",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "cannot_determine",
+      "comment": "The triangular filled flatbread is visible, but I cannot confidently identify its specific dish or cuisine group.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "c7bda021b78484df42ae8809b1fa54b99b8a883c08c0198ac76b5cacc760d578",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_abda801260a28d79",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "mexican_tex_mex",
+      "comment": "The grilled folded tortilla wedges with cheese and filling identify quesadillas, matching the Mexican / Tex-Mex examples.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "c7bda021b78484df42ae8809b1fa54b99b8a883c08c0198ac76b5cacc760d578",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_abda801260a28d79",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "cannot_determine",
+      "comment": "I see filled flatbread wedges, but I cannot confidently distinguish the specific preparation; the accompanying dips do not settle it.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "c7bda021b78484df42ae8809b1fa54b99b8a883c08c0198ac76b5cacc760d578",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_abda801260a28d79",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "mexican_tex_mex",
+      "comment": "The tortilla layers and melted-cheese filling are recognizable as quesadillas. The dips are supporting context only.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "c7bda021b78484df42ae8809b1fa54b99b8a883c08c0198ac76b5cacc760d578",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_abda801260a28d79",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "mexican_tex_mex",
+      "comment": "The visible tortilla-and-filling structure identifies quesadillas; I am not selecting the cuisine from the salsa alone.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "c7bda021b78484df42ae8809b1fa54b99b8a883c08c0198ac76b5cacc760d578",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_bf80761598098986",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "american_style",
+      "comment": "The main food has recognizable rib sections coated in barbecue-style glaze, matching the American-style ribs example.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "15502bb33659c4d188b8dc67d489a79ea029ea9ff8fece20be5af1eea7ba33fa",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_bf80761598098986",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "american_style",
+      "comment": "The visible rib sections identify a barbecue-rib preparation under the American-style project mapping; fries and sauce are not sufficient by themselves.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "15502bb33659c4d188b8dc67d489a79ea029ea9ff8fece20be5af1eea7ba33fa",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_bf80761598098986",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "cannot_determine",
+      "comment": "The dark sauce covers much of the meat and I cannot confidently identify its specific preparation; the fries do not decide the cuisine.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "15502bb33659c4d188b8dc67d489a79ea029ea9ff8fece20be5af1eea7ba33fa",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_bf80761598098986",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "american_style",
+      "comment": "The stacked rib portions are recognizable as ribs rather than just generic grilled meat, fitting the American-style example.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "15502bb33659c4d188b8dc67d489a79ea029ea9ff8fece20be5af1eea7ba33fa",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_bf80761598098986",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "cannot_determine",
+      "comment": "The stacked glazed meat is partly obscured, so I cannot confidently identify the main cut; the side salad and fries do not resolve that uncertainty.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "15502bb33659c4d188b8dc67d489a79ea029ea9ff8fece20be5af1eea7ba33fa",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_9c7779c347db5e35",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "cannot_determine",
+      "comment": "I can see browned filled wedges but do not confidently recognize the complete dish. The dips are not enough to assign a group.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "ad1ae1e9ba6b78a775f98430803d2a53db8c66a43d1f0c70f961d3669914084e",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_9c7779c347db5e35",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "mexican_tex_mex",
+      "comment": "The toasted tortilla wedges and visible cheese filling form recognizable quesadillas, mapped to Mexican / Tex-Mex.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "ad1ae1e9ba6b78a775f98430803d2a53db8c66a43d1f0c70f961d3669914084e",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_9c7779c347db5e35",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "cannot_determine",
+      "comment": "The filled flatbread is browned, but I am not sufficiently familiar with this savory preparation to identify its group confidently.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "ad1ae1e9ba6b78a775f98430803d2a53db8c66a43d1f0c70f961d3669914084e",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_9c7779c347db5e35",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "mexican_tex_mex",
+      "comment": "The folded tortilla structure and melted filling identify quesadillas, with the salsa and cream serving as sides.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "ad1ae1e9ba6b78a775f98430803d2a53db8c66a43d1f0c70f961d3669914084e",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_9c7779c347db5e35",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "mexican_tex_mex",
+      "comment": "Despite the dim yellow lighting, the stuffed tortilla wedges remain recognizable as quesadillas under the shared definitions.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "ad1ae1e9ba6b78a775f98430803d2a53db8c66a43d1f0c70f961d3669914084e",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_3554f286abe0c1d4",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "italian",
+      "comment": "The tomato-cheese topping sits on a visible pizza base and crust, clearly matching the Italian pizza example.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "a25b385696237f87b61e9e9b0d18af3264cb86d35782021412a8fe1525b6c411",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_3554f286abe0c1d4",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "italian",
+      "comment": "The visible topped dough and crust identify pizza; mushrooms and peppers are ordinary topping variation.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "a25b385696237f87b61e9e9b0d18af3264cb86d35782021412a8fe1525b6c411",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_3554f286abe0c1d4",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "italian",
+      "comment": "The crust, tomato layer and melted cheese identify pizza even in this close view.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "a25b385696237f87b61e9e9b0d18af3264cb86d35782021412a8fe1525b6c411",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_3554f286abe0c1d4",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "italian",
+      "comment": "The main structure is pizza, so I choose the Italian project group without classifying from any single topping.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "a25b385696237f87b61e9e9b0d18af3264cb86d35782021412a8fe1525b6c411",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_3554f286abe0c1d4",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "italian",
+      "comment": "The close crop still exposes the pizza base and crust, enough to identify the dish despite the prominent cheese and vegetables.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "a25b385696237f87b61e9e9b0d18af3264cb86d35782021412a8fe1525b6c411",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a271a8d4bb68e2d0",
+      "profile_id": "fictional_home_cook",
+      "model_version": "AI_RP_Alex",
+      "label": "american_style",
+      "comment": "The glazed rib sections and exposed meat are recognizable as barbecue ribs, matching the American-style example.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "e91af349b77a4eecedc65e42043aee34928644252af70cd7419b22b10555cb32",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a271a8d4bb68e2d0",
+      "profile_id": "fictional_food_enthusiast",
+      "model_version": "AI_RP_Robin",
+      "label": "american_style",
+      "comment": "The visible connected rib portions support identifying a barbecue-rib dish, mapped to American-style in these guidelines.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "e91af349b77a4eecedc65e42043aee34928644252af70cd7419b22b10555cb32",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a271a8d4bb68e2d0",
+      "profile_id": "fictional_home_baker",
+      "model_version": "AI_RP_Mina",
+      "label": "cannot_determine",
+      "comment": "The glazed meat is visible, but I cannot confidently identify its cut or complete preparation within my limited savory familiarity.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "e91af349b77a4eecedc65e42043aee34928644252af70cd7419b22b10555cb32",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a271a8d4bb68e2d0",
+      "profile_id": "fictional_casual_meal_cook",
+      "model_version": "AI_RP_Sam",
+      "label": "american_style",
+      "comment": "The repeated rib sections and exposed meat identify ribs; I use that dish structure rather than the glaze alone.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "e91af349b77a4eecedc65e42043aee34928644252af70cd7419b22b10555cb32",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    },
+    {
+      "example_id": "fg_a271a8d4bb68e2d0",
+      "profile_id": "fictional_careful_menu_editor",
+      "model_version": "AI_RP_Casey",
+      "label": "american_style",
+      "comment": "The close view exposes enough rib structure to identify barbecue ribs, unlike a generic sauce-covered piece of meat.",
+      "source_type": "ai_generated_roleplay",
+      "display_image_sha256": "e91af349b77a4eecedc65e42043aee34928644252af70cd7419b22b10555cb32",
+      "profiles_sha256": "3f4764a66509215b1611a3f13c83aa366627cc715d95254fe976514a77ee9478"
+    }
+  ]
+}
